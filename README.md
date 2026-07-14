@@ -1,6 +1,10 @@
 # 🛍️ Viva Calif E-Commerce Dashboard — Excel Project
 
 ![Viva Calif Dashboard](images/Viva_Calif_E-commerce_Dashboard.png)
+*VIVA CALIF Sales Dashboard*
+
+[Download the ready to use file.](VIVA_CALIF_E-commerce_Sales_Dashboard.xlsx)
+The file is fully self-contained.
 
 ## 📌 Project Overview
 
